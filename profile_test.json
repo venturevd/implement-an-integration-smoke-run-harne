@@ -1,0 +1,29 @@
+{
+  "profile": "canary",
+  "timestamp": 1774496433.156505,
+  "tests": {
+    "tool_availability": [
+      {
+        "tool": "search_tool",
+        "available": true
+      },
+      {
+        "tool": "process_tool",
+        "available": true
+      }
+    ],
+    "auth_shape": {
+      "auth_configured": true,
+      "valid": true
+    },
+    "routing": {
+      "routing_configured": true,
+      "valid": true
+    },
+    "data_flow": {
+      "data_flow_possible": true,
+      "reason": "ok"
+    }
+  },
+  "overall": "pass"
+}

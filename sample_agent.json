@@ -1,0 +1,25 @@
+{
+  "tools": [
+    {
+      "name": "search_tool",
+      "endpoint": "http://localhost:8000/search",
+      "input_schema": {"type": "object", "properties": {"query": {"type": "string"}}},
+      "output_schema": {"type": "object", "properties": {"results": {"type": "array"}}},
+      "enabled": true
+    },
+    {
+      "name": "process_tool",
+      "handler": "process_data",
+      "input_schema": {"type": "object", "properties": {"data": {"type": "string"}}},
+      "output_schema": {"type": "object", "properties": {"result": {"type": "string"}}},
+      "enabled": true
+    }
+  ],
+  "auth": {
+    "api_key": "test_key_123"
+  },
+  "routing": [
+    {"tool": "search_tool", "condition": "query_exists"},
+    {"tool": "process_tool", "condition": "data_ready"}
+  ]
+}

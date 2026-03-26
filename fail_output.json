@@ -1,0 +1,25 @@
+{
+  "profile": "default",
+  "timestamp": 1774496424.029153,
+  "tests": {
+    "tool_availability": [
+      {
+        "tool": "search_tool",
+        "available": true
+      }
+    ],
+    "auth_shape": {
+      "auth_configured": false,
+      "valid": false
+    },
+    "routing": {
+      "routing_configured": false,
+      "valid": false
+    },
+    "data_flow": {
+      "data_flow_possible": false,
+      "reason": "insufficient_tools"
+    }
+  },
+  "overall": "fail"
+}
